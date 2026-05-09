@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Last War Survival: 2026 Ultimate Guide</title>
+    <style>
+        :root {
+            --primary: #f39c12; /* Tactical Gold */
+            --bg: #1a1a1a;
+            --card-bg: #2c3e50;
+            --text: #ecf0f1;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 0; line-height: 1.6; }
+        header { background: #000; padding: 20px; text-align: center; border-bottom: 3px solid var(--primary); }
+        nav { display: flex; justify-content: center; background: #333; padding: 10px; gap: 20px; }
+        nav a { color: var(--text); text-decoration: none; font-weight: bold; }
+        .lang-switch { position: absolute; top: 20px; right: 20px; background: var(--primary); color: #000; border: none; padding: 5px 10px; cursor: pointer; border-radius: 5px; }
+        .container { max-width: 1000px; margin: 20px auto; padding: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: var(--card-bg); padding: 20px; border-radius: 10px; border-left: 5px solid var(--primary); }
+        .tier-s { color: #f1c40f; font-weight: bold; }
+        h2 { border-bottom: 2px solid #555; padding-bottom: 10px; }
+        footer { text-align: center; padding: 20px; font-size: 0.8rem; color: #888; }
+    </style>
+</head>
+<body>
+
+<button class="lang-switch" onclick="switchLang()">Switch Language (ES/KR)</button>
+
+<header>
+    <h1 id="site-title">LAST WAR: SURVIVAL HUB 2026</h1>
+    <p id="site-tagline">Elite Strategies for the Consolidation Era</p>
+</header>
+
+<nav>
+    <a href="#meta">Hero Meta</a>
+    <a href="#hq">HQ Guide</a>
+    <a href="#events">Daily Events</a>
+</nav>
+
+<div class="container">
+    <section id="meta">
+        <h2 id="meta-h">2026 Hero Meta Rankings</h2>
+        <div class="grid">
+            <div class="card">
+                <h3><span class="tier-s">S+ Tier:</span> Kimberly</h3>
+                <p>The 2026 "Safe Bet." Remains the undisputed AoE queen for Frostfire Mine and massive SvS battles. Max her first.</p>
+            </div>
+            <div class="card">
+                <h3><span class="tier-s">S Tier:</span> Williams</h3>
+                <p>Essential for the current PvP meta. His team-wide damage reduction is the only way to survive high-level whale rallies.</p>
+            </div>
+            <div class="card">
+                <h3><span class="tier-s">S Tier:</span> DVA</h3>
+                <p>The single-target "Carrying Eraser." Use her to delete backline threats in PvP before they can cycle their skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="hq" style="margin-top:40px;">
+        <h2 id="hq-h">HQ Upgrade Roadmap</h2>
+        <div class="card">
+            <p><strong>The Tech First Rule:</strong> In the 2026 meta, HQ level is a vanity metric. True power comes from the <strong>Tech Center</strong>. Never push HQ 30 unless your T10 research is underway.</p>
+            <ul>
+                <li><strong>Priority 1:</strong> Tech Center & Alliance Center (Assist efficiency).</li>
+                <li><strong>Priority 2:</strong> Drill Grounds (Max troop capacity).</li>
+                <li><strong>Priority 3:</strong> Walls (Avoid being a "farm" during server merges).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="events" style="margin-top:40px;">
+        <h2 id="events-h">VS Duel: The Winning Cycle</h2>
+        <p>Maximize your <strong>Valor Badges</strong> by following this 2026 schedule:</p>
+        <table style="width:100%; text-align:left; border-collapse: collapse;">
+            <tr style="background:#444;"><th>Day</th><th>Focus</th><th>Pro Tip</th></tr>
+            <tr><td>Mon</td><td>Hero Dev</td><td>Save shards for this day only.</td></tr>
+            <tr><td>Tue</td><td>Construction</td><td>Use "Big" building finishes here.</td></tr>
+            <tr><td>Wed</td><td>Research</td><td>Save 100% of badges for this day.</td></tr>
+            <tr><td>Thu</td><td>Train Soldiers</td><td>T10 pushes happen here.</td></tr>
+        </table>
+    </section>
+</div>
+
+<footer>
+    &copy; 2026 Last War Fan Guide. Not affiliated with FunGame.
+</footer>
+
+<script>
+    function switchLang() {
+        const title = document.getElementById('site-title');
+        const metaH = document.getElementById('meta-h');
+        if(title.innerText === "LAST WAR: SURVIVAL HUB 2026") {
+            title.innerText = "CENTRO DE SOBREVIVENCIA 2026";
+            metaH.innerText = "Clasificación de Héroes 2026";
+            // Logic to swap more text would go here
+            alert("Spanish Content Loading...");
+        } else {
+            location.reload();
+        }
+    }
+</script>
+
+</body>
+</html>
